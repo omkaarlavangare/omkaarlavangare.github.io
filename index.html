@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description"
+        content="Omkaar Lavangare — AI and Data Professional. Projects in agentic AI, data engineering and deep learning.">
+    <title>Omkaar Lavangare | AI & Data</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body><a class="skip" href="#main">Skip to content</a>
+    <header>
+        <nav class="wrap" aria-label="Main navigation"><a class="brand" href="#main">OL<span>.</span></a>
+            <div class="navlinks"><a href="#projects">Projects</a><a href="#research">Research</a><a
+                    href="#experience">Experience</a><a href="#contact">Contact</a><button id="theme"
+                    aria-label="Toggle colour theme">◐</button></div>
+        </nav>
+    </header>
+    <main id="main" class="wrap">
+        <section class="hero">
+            <div class="hero-content">
+            <p class="eyebrow">AI ENGINEERING / DATA SCIENCE / ANALYTICS</p>
+            <h1>Omkaar Lavangare<span>.</span></h1>
+            <h2>Building intelligent solutions with AI and data.</h2>
+            <p>AI and Data Professional with over 3 years of industry experience and an MSc in Data Science specialising
+                in AI, awarded with Distinction by Newcastle University. I build practical AI applications and turn
+                complex data into actionable insights.</p>
+            <div class="actions"><a class="button" href="#projects">Explore my work</a><a class="button secondary"
+                    href="https://github.com/omkaarlavangare">GitHub ↗</a><a class="button secondary"
+                    href="https://www.linkedin.com/in/omkaar-lavangare/">LinkedIn ↗</a><a class="button secondary"
+                    id="cv" href="assets/resume.pdf" download="Omkaar_Lavangare_CV.pdf" hidden>Download CV</a></div>
+            <p class="muted">Mumbai, India · Available immediately · Open to relocation</p>
+             </div>
+
+            <div class="hero-photo">
+                <img src="assets/profile.png"
+                    alt="Omkaar Lavangare">
+            </div>
+        </section>
+        <section id="projects">
+            <p class="eyebrow">01 / SELECTED WORK</p>
+            <h2>Projects</h2>
+            <article class="featured panel">
+                <p class="eyebrow">FEATURED PROJECT · AUG–NOV 2026</p>
+                <h3>Agentic AI for Business Intelligence</h3>
+                <p>End-to-end assistant combining natural language-to-SQL, document retrieval and hybrid reasoning for
+                    business analytics.</p>
+                <div class="metrics">
+                    <div><strong>77</strong><small>Passing tests at release</small></div>
+                    <div><strong>4</strong><small>Routing modes</small></div>
+                    <div><strong>1,500</strong><small>Synthetic orders</small></div>
+                </div>
+                <div class="architecture" aria-label="Simplified architecture"><span>User query</span><b
+                        aria-hidden="true">→</b><span>Planner</span><b aria-hidden="true">→</b><span>SQL / RAG / Hybrid
+                        / General</span><b aria-hidden="true">→</b><span>Response</span></div>
+                <p class="tags">Python · LangGraph · LangChain · Groq · SQLite · Chainlit · Docker · GitHub Actions</p>
+                <details>
+                    <summary>Technical case study</summary>
+                    <p><strong>Problem:</strong> Business information is often split between structured spreadsheets and
+                        policy documents.</p>
+                    <p><strong>Solution:</strong> Route questions to SQL, semantic retrieval or combined evidence, with
+                        citation-backed responses and visualisations.</p>
+                    <p><strong>Engineering:</strong> Excel/PDF ingestion, read-only SQL validation, session isolation,
+                        central LLM gateway, rate limits, circuit breakers and CI/CD.</p>
+                    <p><strong>Limitations:</strong> Public demo uses bundled synthetic data; custom uploads are
+                        restricted. Usage counters are process-local and high-traffic capacity has not been validated.
+                    </p>
+                </details>
+                <div class="actions"><a class="button"
+                        href="https://huggingface.co/spaces/omkaarhf/rag-sql-ai-assistant">Live demo ↗</a><a
+                        class="button secondary" href="https://github.com/omkaarlavangare/rag-sql-ai-assistant">Source
+                        code ↗</a><a id="demo-video" class="button secondary" hidden>Watch walkthrough ↗</a></div>
+            </article>
+            <div class="grid">
+                <article class="panel">
+                    <p class="eyebrow">MAY–JUL 2026</p>
+                    <h3>SQL Insight Assistant</h3>
+                    <p>Natural language-to-SQL assistant for PostgreSQL with Claude-generated insights, Plotly
+                        visualisations, schema-aware prompting and automated SQL error recovery.</p>
+                    <p class="tags">Python · LangGraph · Claude · PostgreSQL · SQLAlchemy · Plotly</p><a
+                        href="https://github.com/omkaarlavangare/sql-ai-assistant">Source code ↗</a>
+                </article>
+                <article class="panel">
+                    <p class="eyebrow">JAN–MAR 2026</p>
+                    <h3>Databricks AI & Data Engineering Challenges</h3>
+                    <p>Batch and streaming ETL workflows using Spark, Delta Lake and Medallion Architecture, with
+                        partitioning, caching and query optimisation.</p>
+                    <p class="tags">Databricks · PySpark · SQL · MLflow · Delta Lake</p><a
+                        href="https://github.com/omkaarlavangare/advance-databricks-idc">Source code ↗</a>
+                </article>
+            </div>
+        </section>
+        <section id="research">
+            <p class="eyebrow">02 / RESEARCH</p>
+            <h2>Applied deep learning</h2>
+            <article class="panel">
+                <h3>Disaggregation of Household Water: Hybrid Deep Learning Models</h3>
+                <p class="muted">Newcastle University · May–Aug 2023</p>
+                <p>Investigated water end-use classification using smart meter data provided by the Water Research
+                    Centre (UK). Reviewed 40+ academic publications, designed CNN-LSTM and CNN-GRU models and
+                    benchmarked them against LightGBM using statistical analysis, feature engineering and SMOTE.</p>
+                <p class="tags">TensorFlow · Python · Scikit-learn · Time series · Research</p>
+            </article>
+        </section>
+        <section id="skills">
+            <p class="eyebrow">03 / TOOLKIT</p>
+            <h2>Technical skills</h2>
+            <div class="grid">
+                <article class="panel">
+                    <h3>Generative AI</h3>
+                    <p>LLMs, RAG, LangChain, LangGraph, AI agents, prompt engineering, n8n</p>
+                </article>
+                <article class="panel">
+                    <h3>Machine learning</h3>
+                    <p>TensorFlow, Scikit-learn, deep learning, statistics, Python, R</p>
+                </article>
+                <article class="panel">
+                    <h3>Data engineering</h3>
+                    <p>SQL, PostgreSQL, Databricks, PySpark, ETL, Delta Lake</p>
+                </article>
+                <article class="panel">
+                    <h3>Analytics & delivery</h3>
+                    <p>Power BI, Tableau, Excel, GitHub, Docker, GitHub Actions</p>
+                </article>
+            </div>
+        </section>
+        <section id="experience">
+            <p class="eyebrow">04 / CAREER</p>
+            <h2>Professional experience</h2>
+            <div class="timeline">
+                <article>
+                    <p class="muted">Apr 2026 – Present · India</p>
+                    <h3>Senior Data Analyst · JiBe</h3>
+                    <p>Lead a five-member extraction and QC team, manage vessel maintenance data and support LLM-based
+                        spare-parts extraction through labelled data and output validation.</p>
+                </article>
+                <article>
+                    <p class="muted">Sep 2024 – Dec 2025 · United Kingdom</p>
+                    <h3>Operations Expert · Teleperformance</h3>
+                    <p>Handled high-risk customer cases with 95%+ accuracy, maintained GDPR compliance and monitored
+                        performance through Tableau dashboards.</p>
+                </article>
+                <article>
+                    <p class="muted">Feb–Jul 2022 · India</p>
+                    <h3>Software Development Engineer · Everestek</h3>
+                    <p>Developed Python APIs and PostgreSQL queries, improving processing efficiency by 10%; built
+                        pipelines saving 15 hours per week.</p>
+                </article>
+                <article>
+                    <p class="muted">Dec 2020 – Feb 2022 · India</p>
+                    <h3>Junior Data Analyst · Nirmit Edusol</h3>
+                    <p>Improved student data accuracy by 9% through cleaning and analysis, and delivered Power BI
+                        insights to stakeholders.</p>
+                </article>
+            </div>
+        </section>
+        <section id="education">
+            <p class="eyebrow">05 / EDUCATION & LEARNING</p>
+            <h2>Education and certifications</h2>
+            <article class="panel">
+                <h3>MSc Data Science (Artificial Intelligence) · Distinction</h3>
+                <p>Newcastle University, United Kingdom · Sep 2022 – Sep 2023</p>
+                <p>Machine Learning 73% · Deep Learning 77% · Statistics 76% · Research 74%</p>
+            </article>
+            <div class="certs"><a
+                    href="https://learn.deeplearning.ai/certificates/5dfa73db-dd98-4ca2-ad4f-9089ad217a46">DeepLearning.AI
+                    — Agentic AI ↗</a><a
+                    href="https://courses.edx.org/certificates/7011e467b2d646a398ad02fa5485f5ad">IBM — Data Warehousing
+                    and BI Analytics ↗</a><a
+                    href="https://courses.edx.org/certificates/26a8f28ca6f541ae8e0f566bbe1bc1a5">IBM — Building ETL and
+                    Data Pipelines ↗</a></div>
+        </section>
+        <section id="contact" class="panel contact">
+            <p class="eyebrow">06 / CONTACT</p>
+            <h2>Let's connect.</h2>
+            <p>Open to AI engineering, generative AI, data science and analytics opportunities.</p>
+            <div class="actions"><a class="button" href="mailto:om35317@gmail.com">Email me</a><a
+                    class="button secondary" href="https://www.linkedin.com/in/omkaar-lavangare/">LinkedIn ↗</a></div>
+        </section>
+    </main>
+    <footer class="wrap">© <span id="year">2026</span> Omkaar Lavangare · Built with HTML, CSS and JavaScript.</footer>
+</body>
+
+</html>
